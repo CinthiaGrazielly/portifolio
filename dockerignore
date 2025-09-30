@@ -1,0 +1,9 @@
+# Ignorar pastas pesadas e temporárias
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+data/
+logs/
+.git/

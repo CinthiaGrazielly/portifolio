@@ -1,0 +1,22 @@
+# -------------------------
+# MySQL (Railway)
+# -------------------------
+MYSQL_DATABASE=railway
+MYSQL_ROOT_PASSWORD=mslJXKqZtcvaEtuTRvjVGfgdJOenvIPd
+MYSQLUSER=root
+MYSQLPASSWORD=mslJXKqZtcvaEtuTRvjVGfgdJOenvIPd
+MYSQLHOST=caboose.proxy.rlwy.net
+MYSQLPORT=34295
+MYSQL_URL=mysql://root:mslJXKqZtcvaEtuTRvjVGfgdJOenvIPd@caboose.proxy.rlwy.net:34295/railway
+MYSQL_PUBLIC_URL=mysql://root:mslJXKqZtcvaEtuTRvjVGfgdJOenvIPd@caboose.proxy.rlwy.net:34295/railway
+
+# -------------------------
+# MongoDB (Railway)
+# -------------------------
+USE_RAILWAY=true                   # 👈 força usar Mongo do Railway
+MONGO_URL=mongodb://mongo:EasKDqWLxOvjOQcEYthHapGqslDxDZBa@ballast.proxy.rlwy.net:29726/?authSource=admin
+MONGO_PUBLIC_URL=mongodb://mongo:EasKDqWLxOvjOQcEYthHapGqslDxDZBa@ballast.proxy.rlwy.net:29726
+MONGOUSER=mongo
+MONGOPASSWORD=EasKDqWLxOvjOQcEYthHapGqslDxDZBa
+MONGOHOST=ballast.proxy.rlwy.net
+MONGOPORT=29726
